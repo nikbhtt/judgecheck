@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "judgecheck"
+version = "0.1.0"
+description = "Audit an LLM-as-judge before you trust it: position, length and self-preference bias, agreement with human labels, and an order-consistent leaderboard"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+judgecheck = "judgecheck.cli:main"
+
+[tool.setuptools]
+packages = ["judgecheck"]
